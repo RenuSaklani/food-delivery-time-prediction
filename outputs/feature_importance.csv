@@ -1,0 +1,13 @@
+,0
+remainder__distance_km,0.5890913278754413
+remainder__prep_time_min,0.0985211816465381
+remainder__is_peak_hour,0.07187711356624289
+cat__traffic_Low,0.06365299297200003
+cat__weather_Clear,0.04250316914121603
+remainder__riders_available,0.03304657226925969
+cat__traffic_High,0.029457869823088324
+cat__weather_Rain,0.027668343761383305
+remainder__order_hour,0.02319122963390955
+cat__traffic_Medium,0.010198890490611017
+remainder__is_weekend,0.008538415049105123
+cat__weather_Fog,0.002252893771204628
